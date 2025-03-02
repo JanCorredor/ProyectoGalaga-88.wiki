@@ -1,3 +1,3 @@
 # Galaga '88
 
-Version de Galaga '88 desarrollada en Raylib por Alexandre Garcia Venegas, Jan Corredor Mayol y Arnau Gonzalez Olivé.
+Galaga '88 version developed in Raylib by Alexandre Garcia Venegas, Jan Corredor Mayol y Arnau Gonzalez Olivé.
