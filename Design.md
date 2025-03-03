@@ -12,9 +12,9 @@ objects, etc.
 
 ## Narrative structure
 
-Galaga '88 is the third game in the Galaga series. We take the role of the Blast Fighter, a starship aimed to destroy the hostile Galaga forces and their home planet. The Galaga legions have returned and have taken every planet in their galaxy and are using them as bases.
-
 The Galaga Legions have returned as expected, and are using more strategic methods this time, they've taken every planet in their galaxy & are using them as bases, on top of that, they're using special tech called Icems to enhance their fighters and warp to locations at quick speeds. The UGSF prepared fighters and pilots for war, but kept all at base to wait for the Legions to make their move. And they did, they attacked a UGSF outpost, all fighters from the Lunar Command Center were launched & ordered to attack any Galaxian fighters upon sight.
+
+We take the role of the Blast Fighter, a starship aimed to destroy the hostile Galaga forces and their home planet.
 
 ## Level Analysis
 
