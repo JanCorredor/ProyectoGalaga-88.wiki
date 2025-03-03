@@ -6,9 +6,9 @@ Galaga '88 is a fixed shooter arcade videogame launched released in 1987 for the
 
 ---
 ## Team Members
-* [Jan Corredor Mayol](https://github.com/JanCorredor)<br>
-* [Alexandre Garcia Venegas](https://github.com/Algave2005)<br>
-* [Arnau Gonzalez Olivé](https://github.com/Algave2005)
+* **Code/QA**: [Jan Corredor Mayol](https://github.com/JanCorredor)<br>
+* **Art/Design**: [Alexandre Garcia Venegas](https://github.com/Algave2005)<br>
+* **Management**: [Arnau Gonzalez Olivé](https://github.com/Algave2005)
 
 ## Index
 
