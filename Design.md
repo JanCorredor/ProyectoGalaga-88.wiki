@@ -18,9 +18,9 @@ We take the role of the Blast Fighter, a starship aimed to destroy the hostile G
 
 ## Level Analysis
 
-### Stage 1
+In Galaga '88, the enemies always spawn from a side of the screen, make a loop and then make it into a general formation. Depending on the enemy, changes the behaviour that the enemies have after getting into formation.
 
-The first level is, as usual, the easier. It consists of five waves of enemies that always appear in the same order and from the same place and make into a formation. 
+### Stage 1
 
 The first wave consists of 8 Zako enemies that appear from both sides of the screen, make a loop, and form into a line, shooting you.
 The second wave has 4 Goei and 4 Bong enemies that appear from the lower left side of the screen, making a loop and then getting in the formation.
