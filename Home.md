@@ -1,6 +1,6 @@
 # Galaga '88
 
-Galaga '88 version developed in Raylib
+Galaga '88 is a fixed shooter arcade videogame launched released in 1987 for the Namco System 1.
 
 ![image](https://github.com/user-attachments/assets/0e20a1a3-603c-4be3-9878-53e207fe03f9)
 
