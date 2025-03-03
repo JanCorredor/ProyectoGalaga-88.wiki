@@ -30,7 +30,7 @@ The last wave has the same behaviour as the fourth, but its composed by 8 Bons a
 
 This is the final formation of the enemies in this stage.
 
-(stage1_final)
+![Stage1_Final](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Design/Stage1_Final.png)
 
 ### Stage 2
 
