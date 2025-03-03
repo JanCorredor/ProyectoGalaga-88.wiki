@@ -1,13 +1,9 @@
-# General Analysis
-
-Genre, similar games.
-- History of the game: Original creators, release date, history of versions, etc.
-
-## Genre
+# Genre
 Galaga 88' is a [Top-down](https://spacemonsters.fandom.com/wiki/Top-down_shooter_game) space combat [Shoot 'em up](https://en.wikipedia.org/wiki/Shoot_%27em_up) game. This genre requires you to have quick reflexes, knowing which enemies appear in every level and their behavior.
 
+![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/General%20Analysis/Shoot%20em%20up.png)
 
-## History of the game 
+# History of the game 
 Galaxian, published in 1979, is a [fixed shooter](https://en.wikipedia.org/wiki/Shoot_%27em_up#Fixed_shooters), it's the prequel of Galaga.
 Galaxian was [Namco](https://en.wikipedia.org/wiki/Namco)'s first major arcade video game hit.
 
