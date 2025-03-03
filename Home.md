@@ -5,19 +5,21 @@ Galaga '88 is a fixed shooter arcade videogame launched released in 1987 for the
 ![Galaga Flyer](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/HUD/GALAGA88_LOGO.png)
 
 ---
-[Jan Corredor Mayol](https://github.com/JanCorredor)<br>
-[Alexandre Garcia Venegas](https://github.com/Algave2005)<br>
-[Arnau Gonzalez Olivé](https://github.com/Algave2005)
+##Team Members
+* [Jan Corredor Mayol](https://github.com/JanCorredor)<br>
+* [Alexandre Garcia Venegas](https://github.com/Algave2005)<br>
+* [Arnau Gonzalez Olivé](https://github.com/Algave2005)
+
 ## Index
 
-[General Analysis](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/General-Analysis)
+1. [General Analysis](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/General-Analysis)
 
-[Design](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/Design)
+2. [Design](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/Design)
 
-[UI](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/UI)
+3. [UI](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/UI)
 
-[Audio](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/Audio)
+4. [Audio](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/Audio)
 
-[Art](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/Audio)
+5. [Art](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/Audio)
 
 https://strategywiki.org/wiki/Galaga_%2788/Stages_1-3
