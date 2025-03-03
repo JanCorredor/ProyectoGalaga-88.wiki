@@ -16,4 +16,6 @@ We take the role of the Blast Fighter, a starship aimed to destroy the hostile G
 
 ## Level Analysis
 
+## Gameplay
+
 ## Controls
