@@ -20,6 +20,18 @@ We take the role of the Blast Fighter, a starship aimed to destroy the hostile G
 
 ### Stage 1
 
+The first level is, as usual, the easier. It consists of five waves of enemies that always appear in the same order and from the same place and make into a formation. 
+
+The first wave consists of 8 Zako enemies that appear from both sides of the screen, make a loop, and form into a line, shooting you.
+The second wave has 4 Goei and 4 Bong enemies that appear from the lower left side of the screen, making a loop and then getting in the formation.
+The third wave is similar to the second one, but it has Boos type enemies and appears from the lower right side.
+The fourth wave is composed by an Opening Chick enemy followed by 4 Goei and 4 Zako that appear from the upper left side of the screen and make a loop before entering the general lineup.
+The last wave has the same behaviour as the fourth, but its composed by 8 Bons and appear from the upper right side.
+
+This is the final formation of the enemies in this stage.
+
+(stage1_final)
+
 ### Stage 2
 
 ### Boss
