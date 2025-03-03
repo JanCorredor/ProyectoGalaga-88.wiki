@@ -16,6 +16,14 @@ We take the role of the Blast Fighter, a starship aimed to destroy the hostile G
 
 ## Level Analysis
 
+### Stage 1
+
+### Stage 2
+
+### Stage 3
+
+### Stage 4
+
 ## Gameplay
 
 ## Controls
