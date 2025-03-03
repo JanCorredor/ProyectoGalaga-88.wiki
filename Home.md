@@ -19,3 +19,5 @@ Galaga '88 is a fixed shooter arcade videogame launched released in 1987 for the
 [Audio](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/Audio)
 
 [Art](https://github.com/JanCorredor/ProyectoGalaga-88/wiki/Audio)
+
+https://strategywiki.org/wiki/Galaga_%2788/Stages_1-3
