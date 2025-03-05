@@ -8,3 +8,5 @@ explosions, etc. This should include all animations and be ordered correctly.
 - Only use power of two image resolutions (256x256, 128x64, etc.).
 
 ## Mood Analysis
+
+Galaga '88 presents itself with a serious sci-fi setting 
