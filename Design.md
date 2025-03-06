@@ -43,9 +43,13 @@ This is the final formation of the enemies in this stage before the boss appears
 
 ## Boss
 
+After the enemies of the second stage are all in position a boss appears from the farthest corner of the screen. The Boss moves around the screen in an horizontal zigzag movement and shoots repeatedly to the player.
+
+
+
 # Gameplay
 
-Galaga has a very simple gameplay, the player can move to the sides of the screen and shoot upward. The enemies have various behaviours depending on their type. They can shoot at you, ram at you and catch you with their lasers to make you lose a life. 
+Galaga has a very simple gameplay, the player can move to the sides of the screen and shoot upward. The enemies have various behaviours depending on their type. They can shoot at you, ram at you and catch you with their lasers to make you lose a life. The player has 3 lives, if all of them are lost, the game is over.
 
 # Controls
 In the arcade version of Galaga 88' you use:
