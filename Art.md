@@ -14,7 +14,11 @@ Galaga '88 presents itself with a serious sci-fi setting
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerGalaga88.png)
 
 ## Enemies
-
+![Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Zako.png)
+![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Goei.png)
+![Bon](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Bon.png)
+![Boos](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Boos.png)
+![Chick](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Chick.png)
 
 ## Bullets
 ### Player Bullet
