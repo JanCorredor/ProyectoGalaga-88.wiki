@@ -1,5 +1,3 @@
-# Art
-
  Mood analysis: analysis of the game art mood (humoristic, sci-fi, ...) along with
 concept art.
 - Sprites: All sprite sheets must be PNG with transparency: characters, items,
@@ -7,6 +5,21 @@ explosions, etc. This should include all animations and be ordered correctly.
 - Level art: Level tileset ready to be used as a PNG.
 - Only use power of two image resolutions (256x256, 128x64, etc.).
 
-## Mood Analysis
+# Mood Analysis
 
 Galaga '88 presents itself with a serious sci-fi setting 
+
+# Sprites
+## Player
+![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerGalaga88.png)
+
+## Enemies
+
+
+## Bullets
+### Player Bullet
+![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerBullet.png)
+
+### Enemy Bullet
+
+
