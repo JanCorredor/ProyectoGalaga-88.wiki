@@ -45,7 +45,7 @@ This is the final formation of the enemies in this stage before the boss appears
 
 After the enemies of the second stage are all in position a boss appears from the farthest corner of the screen. The Boss moves around the screen in an horizontal zigzag movement and shoots repeatedly to the player.
 
-
+![StageBoss](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Design/StageBoss.png)
 
 # Gameplay
 
