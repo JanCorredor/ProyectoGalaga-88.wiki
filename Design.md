@@ -51,6 +51,8 @@ After the enemies of the second stage are all in position a boss appears from th
 
 Galaga has a very simple gameplay, the player can move to the sides of the screen and shoot upward. The enemies have various behaviours depending on their type. They can shoot at you, ram at you and catch you with their lasers to make you lose a life. The player has 3 lives, if all of them are lost, the game is over.
 
+Whem the player destroys an enemy, they get points that sum on the total points counter.
+
 # Controls
 In the arcade version of Galaga 88' you use:
 * **The Joystick**: to move the ship to the left or to the right, you cannot move up or down. The ship can't pass beyond the side of screen.
