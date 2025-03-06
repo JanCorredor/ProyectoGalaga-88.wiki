@@ -15,18 +15,18 @@ Galaga '88 presents itself with a serious sci-fi setting
 
 ## Enemies
 Zako<br>
-![Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Zako.png)<br>
+![Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Zako.png)<br><br>
 Goei<br>
-![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Goei.png)<br>
+![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Goei.png)<br><br>
 Bon<br>
-![Bon](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Bon.png)<br>
+![Bon](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Bon.png)<br><br>
 Boos<br>
-![Boos](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Boos.png)<br>
+![Boos](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Boos.png)<br><br>
 Chick<br>
-![Chick](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Chick.png)
+![Chick](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Chick.png)<br><br><br>
 
 Giant Zako<br>
-(sprite giant zako)<br>
+(sprite giant zako)<br><br>
 
 ## Bullets
 ### Player Bullet
