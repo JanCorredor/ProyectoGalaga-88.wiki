@@ -17,26 +17,26 @@ https://www.youtube.com/watch?v=j0PD94kBA0Q
 
 ## FX
 
-Player Shoot
+Player Shoot - 
 [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav)
 <br>
 <br>
-Player Death
+Player Death - 
 [PlayerDeath.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerDeath.wav)
 <br>
 <br>
-Enemy Shoot
+Enemy Shoot - 
 [EnemyShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyShoot.wav)
 <br>
 <br>
-Enemy Death
+Enemy Death - 
 [EnemyDeathExplosion.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyDeathExplosion.wav)
 <br>
 <br>
-Enemy Formation
+Enemy Formation - 
 [EnemyFormation.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyFormation.wav)
 <br>
 <br>
-Click
+Click - 
 [EnemyFormation.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/Click.wav)
 
