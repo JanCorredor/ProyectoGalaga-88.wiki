@@ -44,7 +44,7 @@ Enemy Formation -
 The sound effect that plays when the enemy are in formation
 <br><br>
 Click - 
-[EnemyFormation.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/Click.wav)
+[Click.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/Click.wav)
 <br>
 The sound of the confirm button.
 <br><br>
