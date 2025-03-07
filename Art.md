@@ -26,7 +26,7 @@ Chick<br>
 ![Chick](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Chick.png)<br><br><br>
 
 Giant Zako<br>
-(sprite giant zako)<br><br>
+![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Galaga_'88_Giant%20Zako.png)<br><br>
 
 ## Bullets
 ### Player Bullet
