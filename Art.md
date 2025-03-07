@@ -7,7 +7,7 @@ explosions, etc. This should include all animations and be ordered correctly.
 
 # Mood Analysis
 
-Galaga '88 presents itself with a serious sci-fi setting 
+Galaga '88 presents itself with a serious sci-fi setting, and so does its art.
 
 # Sprites
 ## Player
