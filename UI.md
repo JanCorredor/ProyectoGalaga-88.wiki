@@ -18,6 +18,6 @@ This is the gameplay screen, here you have:
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/UI/Galaga_'88_gameplay.png)
 
 ## End Screen
-In this screen, you have the top 8 high scores with their 3 initials.
+Whether you die or you win, you will get this screen at the end of all, where you can see the top 8 high scores with their respective 3 initials.
 
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/UI/Galaga_'88_ending_screen.png)
