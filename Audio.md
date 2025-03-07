@@ -6,14 +6,11 @@
 
 ## Music
 
-Opening Cutscene Theme
-https://www.youtube.com/watch?v=2vqiMY1A5FQ
+Opening Cutscene Theme - [OST - Galaga Opening.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/OST%20-%20Galaga%20Opening.wav)
 
-Game Over Theme
-https://www.youtube.com/watch?v=kxKJDcNSkkA
+Game Over Theme - [OST - Galaga Defeat.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/OST%20-%20Galaga%20Defeat.wav)
 
-Win Theme
-https://www.youtube.com/watch?v=j0PD94kBA0Q
+Win Theme - [OST - Galaga Ending Win.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/OST%20-%20Galaga%20Ending%20Win.wav)
 
 ## FX
 
