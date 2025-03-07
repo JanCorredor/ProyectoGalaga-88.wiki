@@ -1,7 +1,3 @@
-- Workflow of menus: intro, high scores, end game, etc.
-- HUD Analysis: each area of the in-game UI should be explained.
-- Sprite sheet of all the UI elements: typos, buttons, bars, icons, etc.
-
 # Workflow of menus
 ## Main Screen
 This is the starting screen, in this screen you insert your coin to start playing the game.
@@ -21,3 +17,5 @@ This is the gameplay screen, here you have:
 Whether you die or you win, you will get this screen at the end of all, where you can see the top 8 high scores with their respective 3 initials.
 
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/UI/Galaga_'88_ending_screen.png)
+
+# Sprite sheet of all the UI elements
