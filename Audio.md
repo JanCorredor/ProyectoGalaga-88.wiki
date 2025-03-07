@@ -18,5 +18,5 @@ https://www.youtube.com/watch?v=j0PD94kBA0Q
 ## FX
 
 Player Shoot
-https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav
+[PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav)
 
