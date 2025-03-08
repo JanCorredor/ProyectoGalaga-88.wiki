@@ -1,6 +1,4 @@
-# Audio
-
-## Music
+# Music
 
 Opening Cutscene Theme - [OST - Galaga Opening.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/OST%20-%20Galaga%20Opening.wav)
 <br>
@@ -16,7 +14,7 @@ Win Theme - [OST - Galaga Ending Win.wav](https://github.com/JanCorredor/Proyect
 The theme of the victory screen.
 <br><br>
 
-## FX
+# FX
 
 Player Shoot - 
 [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav)
@@ -31,7 +29,7 @@ Player's death animation sound effect.
 Enemy Shoot - 
 [EnemyShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyShoot.wav)
 <br>
-Enemyies bullets sound effect.
+Enemies bullets sound effect.
 <br><br>
 Enemy Death - 
 [EnemyDeathExplosion.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyDeathExplosion.wav)
@@ -41,7 +39,7 @@ Enemies death animation sound effect.
 Enemy Formation - 
 [EnemyFormation.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyFormation.wav)
 <br>
-The sound effect that plays when the enemy are in formation
+The sound effect that plays when the enemy is in formation
 <br><br>
 Click - 
 [Click.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/Click.wav)
