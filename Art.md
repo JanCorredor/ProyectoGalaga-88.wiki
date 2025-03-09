@@ -26,7 +26,7 @@ Despite its cheerful presentation, the game fills their players with tension, as
 | Goei | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Goei.png) |
 | Bon | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Bon.png) |
 | Boos | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Boos.png) |
-| Chick | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Chick.png) |
+| Chick | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Chick_resize.png) |
 | **Bosses** |
 | Giant Zako | ![Giant Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Galaga_'88_Giant%20Zako.png) |
 
