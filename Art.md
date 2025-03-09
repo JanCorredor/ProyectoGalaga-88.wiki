@@ -11,6 +11,9 @@ Galaga '88 has a vibrant and energetic mood, blending nostalgic arcade intensity
 
 Despite its cheerful presentation, the game fills their players with tension, as they must react quickly to dodge enemy fire and strategically manage their ship. This mix of fun and challenge makes Galaga '88 feel both rewarding and enjoyable, capturing the essence of classic arcade action with a polished and dynamic tone.
 
+![TitleScreen](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/ConceptArt_Title.png)
+![Ship](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/ConceptArt_Ship.png)
+
 # Sprites
 ## Player
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerGalaga88.png)
