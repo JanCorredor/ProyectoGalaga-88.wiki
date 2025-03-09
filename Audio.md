@@ -16,42 +16,12 @@ The theme of the victory screen.
 
 # FX
 
-Player Shoot - 
-[PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav)
-<br>
-Player's bullets sound effect.
-<br><br>
-Player Death - 
-[PlayerDeath.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerDeath.wav)
-<br>
-Player's death animation sound effect.
-<br><br>
-Enemy Shoot - 
-[EnemyShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyShoot.wav)
-<br>
-Enemies bullets sound effect.
-<br><br>
-Enemy Death - 
-[EnemyDeathExplosion.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyDeathExplosion.wav)
-<br>
-Enemies death animation sound effect.
-<br><br>
-Enemy Formation - 
-[EnemyFormation.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyFormation.wav)
-<br>
-The sound effect that plays when the enemy is in formation
-<br><br>
-Click - 
-[Click.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/Click.wav)
-<br>
-The sound of the confirm button.
-<br><br>
-| Name | Sprite | Description |
+| Sound name | Link | Description |
 | --- | --- | --- |
 | Player Shoot | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | Player's bullets sound effect. |
-| Player Shoot | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | Player's bullets sound effect. |
-| Player Shoot | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | Player's bullets sound effect. |
-| Player Shoot | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | Player's bullets sound effect. |
-| Player Shoot | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | Player's bullets sound effect. |
-| Player Shoot | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | Player's bullets sound effect. |
+| Player Death | [PlayerDeath.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerDeath.wav) | Player's death animation sound effect. |
+| Enemy Shoot | [EnemyShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyShoot.wav) | Enemies bullets sound effect. |
+| Enemy Death | [EnemyDeathExplosion.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyDeathExplosion.wav) | Enemies death animation sound effect. |
+| Enemy Formation | [EnemyFormation.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/EnemyFormation.wav) | The sound effect that plays when the enemy is in formation. |
+| Click | [Click.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/Click.wav) | The sound of the confirm button. |
 
