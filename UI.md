@@ -2,7 +2,7 @@
 ## Main Screen
 This is the starting screen, in this screen you insert your coin to start playing the game.
 
-![TitleScreen](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/ConceptArt_Title.png)
+![TitleScreen](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/UI/Galaga_'88_title_screen.png)
 
 ## Gameplay Screen
 This is the gameplay screen, here you have:
