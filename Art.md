@@ -7,7 +7,9 @@ explosions, etc. This should include all animations and be ordered correctly.
 
 # Mood Analysis
 
-Galaga '88 presents itself with a serious sci-fi setting, and so does its art.
+Galaga '88 has a vibrant and energetic mood, blending nostalgic arcade intensity with a playful and upbeat sci-fi atmosphere. The game's colorful visuals, lively music, and smooth animations create an engaging and lighthearted feel, while the increasing difficulty and the almost infinite enemy waves maintain a sense of urgency and excitement.
+
+Despite its cheerful presentation, the game fills their players with tension, as they must react quickly to dodge enemy fire and strategically manage their ship. This mix of fun and challenge makes Galaga '88 feel both rewarding and enjoyable, capturing the essence of classic arcade action with a polished and dynamic tone.
 
 # Sprites
 ## Player
