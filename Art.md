@@ -18,8 +18,6 @@ Despite its cheerful presentation, the game fills their players with tension, as
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerGalaga88.png)
 
 ## Enemies
-Goei<br>
-![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Goei.png)<br><br>
 Bon<br>
 ![Bon](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Bon.png)<br><br>
 Boos<br>
@@ -30,10 +28,15 @@ Chick<br>
 **Giant Zako**<br>
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Galaga_'88_Giant%20Zako.png)<br><br>
 
-| Command | Description |
+| Name | Sprite |
 | --- | --- |
 | Zako | ![Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Zako.png) |
 | Goei | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Goei.png) |
+| Bon | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Bon.png) |
+| Boos | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Boos.png) |
+| Chick | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Chick.png) |
+| --- | --- |
+| Giant Zako | ![Giant Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Galaga_'88_Giant%20Zako.png) |
 
 ## Bullets
 ### Player Bullet
