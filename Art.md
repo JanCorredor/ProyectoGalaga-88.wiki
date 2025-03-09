@@ -29,7 +29,7 @@ Boos<br>
 Chick<br>
 ![Chick](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Chick.png)<br><br><br>
 
-Giant Zako<br>
+**Giant Zako**<br>
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Galaga_'88_Giant%20Zako.png)<br><br>
 
 ## Bullets
