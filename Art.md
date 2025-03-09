@@ -32,6 +32,11 @@ Chick<br>
 **Giant Zako**<br>
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Galaga_'88_Giant%20Zako.png)<br><br>
 
+| Command | Description |
+| --- | --- |
+| Zako | ![Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Zako.png) |
+| git diff | Show file differences that haven't been staged |
+
 ## Bullets
 ### Player Bullet
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerBullet.png)
