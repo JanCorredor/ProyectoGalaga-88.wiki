@@ -6,7 +6,7 @@ Galaga '88 is a fixed shooter arcade video game released in 1987 for the Namco S
 
 ---
 # Our Team GrupoDeNombre
-![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/LogoGrupoDeNombre.png)
+![Logo](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/GrupoDeNombre.png)
 ## Team Members
 * **Code/QA**: [Jan Corredor Mayol](https://github.com/JanCorredor)<br>
 * **Art/Design**: [Alexandre Garcia Venegas](https://github.com/Algave2005)<br>
