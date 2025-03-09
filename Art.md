@@ -14,19 +14,11 @@ Despite its cheerful presentation, the game fills their players with tension, as
 ![Ship](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/ConceptArt_Ship.png)
 
 # Sprites
+
 ## Player
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerGalaga88.png)
 
 ## Enemies
-Bon<br>
-![Bon](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Bon.png)<br><br>
-Boos<br>
-![Boos](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Boos.png)<br><br>
-Chick<br>
-![Chick](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Chick.png)<br><br><br>
-
-**Giant Zako**<br>
-![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Galaga_'88_Giant%20Zako.png)<br><br>
 
 | Name | Sprite |
 | --- | --- |
