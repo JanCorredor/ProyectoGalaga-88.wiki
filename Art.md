@@ -18,8 +18,6 @@ Despite its cheerful presentation, the game fills their players with tension, as
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerGalaga88.png)
 
 ## Enemies
-Zako<br>
-![Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Zako.png)<br><br>
 Goei<br>
 ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Goei.png)<br><br>
 Bon<br>
@@ -35,7 +33,7 @@ Chick<br>
 | Command | Description |
 | --- | --- |
 | Zako | ![Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Zako.png) |
-| git diff | Show file differences that haven't been staged |
+| Goei | ![Goei](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Goei.png) |
 
 ## Bullets
 ### Player Bullet
