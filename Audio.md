@@ -14,6 +14,12 @@ Win Theme - [OST - Galaga Ending Win.wav](https://github.com/JanCorredor/Proyect
 The theme of the victory screen.
 <br><br>
 
+| Song name | Link | Description |
+| --- | --- | --- |
+| Opening Cutscene Theme | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | The theme from the opening sequence. |
+| Game Over Theme | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | The theme of the defeat screen. |
+| Win Theme | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | The theme of the victory screen. |
+
 # FX
 
 | Sound name | Link | Description |
