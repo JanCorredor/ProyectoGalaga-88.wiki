@@ -31,14 +31,10 @@ Despite its cheerful presentation, the game fills their players with tension, as
 | Giant Zako | ![Giant Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Galaga_'88_Giant%20Zako.png) |
 
 ## Items
-### Player Bullet
-![PlayerBullet](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerBullet.png)
-
-### Enemy Bullet
 
 | Name | Sprite |
 | --- | --- |
 | Player Bullet | ![PlayerBullet](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerBullet.png) |
-| Enemy Bullet | ![Zako](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Sprites/Zako.png) |
+| Enemy Bullet | ![PlayerBullet](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Player/PlayerBullet.png) |
 
 
