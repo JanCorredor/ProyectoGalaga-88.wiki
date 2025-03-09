@@ -46,4 +46,7 @@ Click -
 <br>
 The sound of the confirm button.
 <br><br>
+| Name | Sprite | Description |
+| --- | --- |
+| Player Shoot | [PlayerShoot.wav](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/Audio/PlayerShoot.wav) | hola |
 
