@@ -19,3 +19,5 @@ Whether you die or you win, you will get this screen at the end of all, where yo
 ![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/UI/Galaga_'88_ending_screen.png)
 
 # Sprite sheet of all the UI elements
+
+![](https://github.com/JanCorredor/ProyectoGalaga-88/blob/main/resources/Wiki/UI/UI_Spritesheet.png)
